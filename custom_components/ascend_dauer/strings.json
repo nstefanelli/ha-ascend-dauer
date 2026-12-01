@@ -1,0 +1,64 @@
+{
+  "config": {
+    "flow_title": "{host}",
+    "step": {
+      "user": {
+        "title": "Ascend by Dauer",
+        "description": "Enter the IP address of the Ascend Wi-Fi controller. Add each controller (zone) separately.",
+        "data": {
+          "host": "Host",
+          "name": "Name (e.g. Ascend Front)"
+        }
+      },
+      "discovery_confirm": {
+        "title": "Ascend by Dauer",
+        "description": "Found an Ascend controller at {host}. Give it a name (e.g. Ascend Rear).",
+        "data": {
+          "name": "Name"
+        }
+      },
+      "reconfigure": {
+        "title": "Ascend by Dauer",
+        "description": "Change the controller's IP address.",
+        "data": {
+          "host": "Host"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "No Ascend controller answered at that address.",
+      "not_ascend": "That device is not an Ascend controller.",
+      "wrong_device": "A different Ascend controller answered at that address."
+    },
+    "abort": {
+      "already_configured": "This controller is already set up.",
+      "not_ascend": "That device is not an Ascend controller.",
+      "cannot_connect": "No Ascend controller answered at that address.",
+      "reconfigure_successful": "The controller's address was updated."
+    }
+  },
+  "services": {
+    "set_scene": {
+      "name": "Set Scene",
+      "description": "Run a custom scene on the lights.",
+      "fields": {
+        "type": {
+          "name": "Type",
+          "description": "Scene type number (as used by the Ascend app)."
+        },
+        "speed": {
+          "name": "Speed",
+          "description": "Speed, 0-100."
+        },
+        "brightness": {
+          "name": "Brightness",
+          "description": "Brightness, 0-100."
+        },
+        "colors": {
+          "name": "Colors",
+          "description": "List of [hue 0-360, saturation 0-100, value 0-100]."
+        }
+      }
+    }
+  }
+}

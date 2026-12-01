@@ -1,0 +1,23 @@
+set_scene:
+  target:
+    entity:
+      integration: ascend_dauer
+      domain: light
+  fields:
+    type:
+      required: true
+      selector:
+        number: { min: 0, max: 255, mode: box }
+    speed:
+      default: 50
+      selector:
+        number: { min: 0, max: 100 }
+    brightness:
+      default: 100
+      selector:
+        number: { min: 0, max: 100 }
+    colors:
+      required: true
+      example: "[[0, 100, 100], [240, 100, 100]]"
+      selector:
+        object:

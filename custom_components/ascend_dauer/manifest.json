@@ -1,0 +1,20 @@
+{
+  "domain": "ascend_dauer",
+  "name": "Ascend by Dauer",
+  "codeowners": [
+    "@nstefanelli"
+  ],
+  "config_flow": true,
+  "dhcp": [
+    {
+      "hostname": "zengge-*",
+      "macaddress": "8CE807*"
+    }
+  ],
+  "documentation": "https://github.com/nstefanelli/ha-ascend-dauer",
+  "integration_type": "device",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/nstefanelli/ha-ascend-dauer/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}

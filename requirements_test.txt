@@ -1,0 +1,6 @@
+# Test dependencies. The plugin pin installs Home Assistant 2026.2.x; the
+# declared floor (hacs.json, 2024.11) is checked by reading HA's source, not run.
+# Run: uv run --no-project --python 3.13 --with-requirements requirements_test.txt pytest tests -q
+pytest==9.0.0
+pytest-asyncio==1.3.0
+pytest-homeassistant-custom-component==0.13.316
